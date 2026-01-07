@@ -1,4 +1,4 @@
-package az.edu.itbrains.Aptekk.dtos.response;
+package az.edu.itbrains.Aptekk.dtos.feature;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -10,7 +10,7 @@ import lombok.Setter;
 @AllArgsConstructor
 @NoArgsConstructor
 
-public class FeaturesResponseDto {
+public class FeaturesDto {
     private Long id;
     private String icon;
     private String title;

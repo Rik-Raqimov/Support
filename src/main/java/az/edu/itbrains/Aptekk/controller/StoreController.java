@@ -1,6 +1,6 @@
 package az.edu.itbrains.Aptekk.controller;
 
-import az.edu.itbrains.Aptekk.dtos.response.CureStoreDto;
+import az.edu.itbrains.Aptekk.dtos.cure.CureStoreDto;
 import az.edu.itbrains.Aptekk.services.CureService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Controller;

@@ -1,5 +1,5 @@
-package az.edu.itbrains.Aptekk.dtos.response;
+package az.edu.itbrains.Aptekk.dtos.category;
 
-public class CategoryResponseDto {
+public class CategoryDto {
 
 }

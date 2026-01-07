@@ -1,4 +1,4 @@
-package az.edu.itbrains.Aptekk.dtos.response;
+package az.edu.itbrains.Aptekk.dtos.cure;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
@@ -6,7 +6,7 @@ import lombok.NoArgsConstructor;
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
-public class CureDetailResponseDto {
+public class CureDetailDto {
     private Long id;
     private String title;
     private String description;

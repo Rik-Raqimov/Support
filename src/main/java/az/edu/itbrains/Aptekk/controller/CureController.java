@@ -1,6 +1,6 @@
 package az.edu.itbrains.Aptekk.controller;
 
-import az.edu.itbrains.Aptekk.dtos.response.CureDetailResponseDto;
+import az.edu.itbrains.Aptekk.dtos.cure.CureDetailDto;
 import az.edu.itbrains.Aptekk.services.CureService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Controller;
@@ -17,7 +17,7 @@ public class CureController {
 
     @GetMapping("/cure/{id}") // localhost:8080/cure
     public String cure (@PathVariable Long id, Model model)  {
-        List<CureDetailResponseDto> cureDetailResponseDtoList = cureService.getCuresList(id);
+        List<CureDetailDto> cureDetailResponseDtoList = cureService.getCuresList(id);
         model.addAttribute("cures", cureDetailResponseDtoList);
         return "cure";
     }

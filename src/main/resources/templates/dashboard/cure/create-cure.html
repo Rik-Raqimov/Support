@@ -21,6 +21,69 @@
 <body id="page-top">
 <div layout:fragment="content" class="container-fluid">
 
+    <h3>Cure Yarat</h3>
+
+    <form method="post">
+
+        <!-- Title -->
+        <div class="mb-3">
+            <label>Title</label>
+            <input type="text"
+                   name="title"
+                   class="form-control"
+                   placeholder="Title daxil edin">
+        </div>
+
+        <!-- Description -->
+        <div class="mb-3">
+            <label>Description</label>
+            <textarea name="description"
+                      class="form-control"
+                      placeholder="Description daxil edin"></textarea>
+        </div>
+
+        <!-- Price -->
+        <div class="mb-3">
+            <label>Price</label>
+            <input type="number"
+                   step="0.01"
+                   name="price"
+                   class="form-control"
+                   placeholder="Price daxil edin">
+        </div>
+
+        <!-- Ordering Information -->
+        <div class="mb-3">
+            <label>Ordering Information</label>
+            <textarea name="orderingInformation"
+                      class="form-control"
+                      placeholder="Ordering information daxil edin"></textarea>
+        </div>
+
+        <!-- Specifications -->
+        <div class="mb-3">
+            <label>Specifications</label>
+            <textarea name="specifications"
+                      class="form-control"
+                      placeholder="Specifications daxil edin"></textarea>
+        </div>
+
+        <!-- Image URL -->
+        <div class="mb-3">
+            <label>Image URL</label>
+            <input type="text"
+                   name="imageUrl"
+                   class="form-control"
+                   placeholder="Image URL daxil edin">
+        </div>
+
+        <hr>
+
+        <button type="submit" class="btn btn-primary">
+            Save
+        </button>
+
+    </form>
 
 
 

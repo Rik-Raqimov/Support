@@ -8,7 +8,7 @@ import lombok.NoArgsConstructor;
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
-public class CureDashboardUpdateDto {
+public class CureUpdateDto {
     private Long id;
     private String title;
     private String description;

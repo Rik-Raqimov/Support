@@ -25,7 +25,7 @@
                         <h2 class="sub-title">Effective Medicine, New Medicine Everyday</h2>
                         <h1>Aptekimizə xoş gəlmişsiniz</h1>
                         <p>
-                            <a href="#" class="btn btn-primary px-5 py-3">İndi Al</a>
+                            <a href="/store" class="btn btn-primary px-5 py-3">İndi Al</a>
                         </p>
                     </div>
                 </div>
@@ -38,7 +38,7 @@
             <div class="row align-items-stretch section-overlap">
                 <div class="col-md-6 col-lg-4 mb-4 mb-lg-0">
                     <div class="banner-wrap bg-primary h-100">
-                        <a href="#" class="h-100">
+                        <a class="h-100">
                             <h5>Free <br> Shipping</h5>
                             <p>
                                 Amet sit amet dolor
@@ -49,7 +49,7 @@
                 </div>
                 <div class="col-md-6 col-lg-4 mb-4 mb-lg-0">
                     <div class="banner-wrap h-100">
-                        <a href="#" class="h-100">
+                        <a class="h-100">
                             <h5>Season <br> Sale 50% Off</h5>
                             <p>
                                 Amet sit amet dolor
@@ -60,7 +60,7 @@
                 </div>
                 <div class="col-md-6 col-lg-4 mb-4 mb-lg-0">
                     <div class="banner-wrap bg-warning h-100">
-                        <a href="#" class="h-100">
+                        <a class="h-100">
                             <h5>Buy <br> A Gift Card</h5>
                             <p>
                                 Amet sit amet dolor
@@ -138,28 +138,10 @@
                 <div class="col-md-12 block-3 products-wrap">
                     <div class="nonloop-block-3 owl-carousel">
 
-                        <div class="text-center item mb-4">
-                            <a href="cure.html"> <img src="/front/images/product_03.png" alt="Image"></a>
-                            <h3 class="text-dark"><a href="cure.html">Umcka Cold Care</a></h3>
-                            <p class="price">$120.00</p>
-                        </div>
-
-                        <div class="text-center item mb-4">
-                            <a href="cure.html"> <img src="/front/images/product_01.png" alt="Image"></a>
-                            <h3 class="text-dark"><a href="cure.html">Umcka Cold Care</a></h3>
-                            <p class="price">$120.00</p>
-                        </div>
-
-                        <div class="text-center item mb-4">
-                            <a href="cure.html"> <img src="/front/images/product_02.png" alt="Image"></a>
-                            <h3 class="text-dark"><a href="cure.html">Umcka Cold Care</a></h3>
-                            <p class="price">$120.00</p>
-                        </div>
-
-                        <div class="text-center item mb-4">
-                            <a href="cure.html"> <img src="/front/images/product_04.png" alt="Image"></a>
-                            <h3 class="text-dark"><a href="cure.html">Umcka Cold Care</a></h3>
-                            <p class="price">$120.00</p>
+                        <div th:each="product : ${products}" class="text-center item mb-4">
+                            <a href="/cure"> <img th:src="${product.imageUrl}" alt="Image"></a>
+                            <h3 th:text="${product.title}" class="text-dark"><a href="cure.html">Umcka Cold Care</a></h3>
+                            <p th:text="${product.price}" class="price">$120.00</p>
                         </div>
 
                     </div>

@@ -8,7 +8,7 @@ import lombok.NoArgsConstructor;
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
-public class CureDashboardCreateDto {
+public class CureCreateDto {
     private String title;
     private String description;
     private float price;

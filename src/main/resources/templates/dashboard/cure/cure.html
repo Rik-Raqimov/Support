@@ -21,8 +21,58 @@
 <body id="page-top">
 <div layout:fragment="content" class="container-fluid">
 
+    <table class="table table-striped table-hover">
+        <a class="btn btn-primary" href="/dashboard/cure/create">Create</a>
+        <thead>
+        <tr>
+            <th scope="col">Adı</th>
+            <th scope="col">Şəkil</th>
+            <th scope="col">Price</th>
+            <th scope="col">Actions</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr th:each="cure :${product}">
+            <td th:text="${cure.title}"></td>
+            <td>
+                <img width="90" height="110" th:src="${cure.imageUrl}">
+            </td>
+            <td th:text="${cure.price}"></td>
+            <td class="d-flex gap-2">
+                <a th:href="'/dashboard/cure/edit/' + ${cure.id}"
+                   class="btn btn-sm btn-primary">
+                    <i class="fas fa-edit"></i> Update
+                </a>
+                <button
+                        th:data-id="${cure.id}"
+                        data-url="/dashboard/cure/delete"
+                        onclick="deleteEntity(this)">
+                    <i class="fas fa-trash"></i>
+                    Delete
+                </button>
+            </td>
+        </tr>
+        </tbody>
+    </table>
 
+    <script>
+        function deleteEntity(btn) {
+            const id = btn.getAttribute('data-id');
 
+            fetch('/dashboard/cure/delete/' + id, {
+                method: 'POST',
+                headers: {
+                    'X-Requested-With': 'XMLHttpRequest',
+                    'Content-Type': 'application/json'
+                }
+            }).then(response => {
+                if(response.ok) {
+                    // обновляем страницу после удаления
+                    location.reload();
+                }
+            }).catch(console.error);
+        }
+    </script>
 
 
 </div>

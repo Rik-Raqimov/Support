@@ -1,4 +1,4 @@
-package az.edu.itbrains.Aptekk.dtos.response;
+package az.edu.itbrains.Aptekk.dtos.cure;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
@@ -11,5 +11,5 @@ public class CureFeaturedDto {
     private Long id;
     private String title;
     private float price;
-    private String imgUrl;
+    private String imageUrl;
 }

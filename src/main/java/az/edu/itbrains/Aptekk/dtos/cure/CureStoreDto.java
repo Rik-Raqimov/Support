@@ -1,4 +1,4 @@
-package az.edu.itbrains.Aptekk.dtos.response;
+package az.edu.itbrains.Aptekk.dtos.cure;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;

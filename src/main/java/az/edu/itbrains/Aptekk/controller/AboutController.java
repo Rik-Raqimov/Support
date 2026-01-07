@@ -1,8 +1,8 @@
 package az.edu.itbrains.Aptekk.controller;
 
-import az.edu.itbrains.Aptekk.dtos.response.AboutResponseDto;
-import az.edu.itbrains.Aptekk.dtos.response.FeaturesResponseDto;
-import az.edu.itbrains.Aptekk.dtos.response.TeamResponseDto;
+import az.edu.itbrains.Aptekk.dtos.about.AboutDto;
+import az.edu.itbrains.Aptekk.dtos.feature.FeaturesDto;
+import az.edu.itbrains.Aptekk.dtos.team.TeamDto;
 import az.edu.itbrains.Aptekk.services.AboutService;
 import az.edu.itbrains.Aptekk.services.FeaturesService;
 import az.edu.itbrains.Aptekk.services.TeamService;
@@ -23,7 +23,7 @@ public class AboutController {
     @GetMapping("/about") // localhost:8080/about
     public String about(Model model) {
         // About məlumatları
-        AboutResponseDto aboutResponseDto = aboutService.getAboutsList();
+        AboutDto aboutResponseDto = aboutService.getAboutsList();
         model.addAttribute("about", aboutResponseDto);
 
         // İlk section-dan video götür (əgər varsa)
@@ -46,11 +46,11 @@ public class AboutController {
         }
 
         // Team məlumatları
-        List<TeamResponseDto> teamResponseDtoList = teamService.getTeamsList();
+        List<TeamDto> teamResponseDtoList = teamService.getTeamsList();
         model.addAttribute("teams", teamResponseDtoList);
 
         // Features məlumatları
-        List<FeaturesResponseDto> featuresResponseDtoList = featuresService.getFeaturesList();
+        List<FeaturesDto> featuresResponseDtoList = featuresService.getFeaturesList();
         model.addAttribute("features", featuresResponseDtoList);
 
         return "about";

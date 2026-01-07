@@ -1,11 +1,18 @@
 package az.edu.itbrains.Aptekk.models;
 
-import jakarta.persistence.Embeddable;
-import lombok.Data;
+import jakarta.persistence.*;
+import lombok.*;
 
-@Data
-@Embeddable
+@Getter
+@Setter
+@AllArgsConstructor
+@NoArgsConstructor
+@Entity
+@Table(name = "about_section")
 public class AboutSection {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
     private String title;
     private String description;
     private String videoUrl;
@@ -14,4 +21,7 @@ public class AboutSection {
     // BU SAHƏLƏR ƏLAVƏ OLUNMALIDIR!
     private Boolean isYouTube;
     private String videoId;
+
+    @ManyToOne
+    private About about;
 }

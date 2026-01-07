@@ -1,11 +1,11 @@
 package az.edu.itbrains.Aptekk.services;
 
-import az.edu.itbrains.Aptekk.dtos.response.AboutResponseDto;
-import az.edu.itbrains.Aptekk.dtos.response.TeamResponseDto;
+
+import az.edu.itbrains.Aptekk.dtos.team.TeamDto;
 
 import java.util.List;
 
 public interface TeamService {
-    List<TeamResponseDto> getTeamsList();
+    List<TeamDto> getTeamsList();
 
 }

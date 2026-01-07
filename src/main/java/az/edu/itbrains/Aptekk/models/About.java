@@ -25,8 +25,7 @@ public class About {
     private String description;
 
 
-    @ElementCollection
-    @CollectionTable(name = "about_section", joinColumns = @JoinColumn(name = "about_id"))
+    @OneToMany(mappedBy = "about")
     private List <AboutSection> sections;
 
 }

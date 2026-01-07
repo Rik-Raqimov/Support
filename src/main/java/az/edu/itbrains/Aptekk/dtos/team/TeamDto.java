@@ -1,12 +1,16 @@
-package az.edu.itbrains.Aptekk.dtos.response;
-import lombok.*;
+package az.edu.itbrains.Aptekk.dtos.team;
+
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
 
 @Getter
 @Setter
 @AllArgsConstructor
 @NoArgsConstructor
 
-public class TeamResponseDto {
+public class TeamDto {
     private Long id;
     private String name;
     private String position;
